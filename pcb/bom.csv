@@ -13,4 +13,5 @@ Item,References,Value,Footprint,Quantity,Unit Price (USD),Total (USD),Link
 15,CN3,SPS30,B5B-PH-K-S-_LF_SN,1,38.99,38.99,https://sensirion.com/products/catalog/SPS30
 16,CN4,LUX SENSOR,B5B-PH-K-S-_LF_SN,1,2.10,2.10,https://www.aliexpress.com/item/1005007790877449.html
 17,USB1,TYPE-C_16P_QTWT,TYPE-C_16P_QTWT,1,0.0713,0.0713,https://www.lcsc.com/product-detail/C5187472.html
-TOTAL,,,,30,,111.2301,
+18,-,PCB + Shipping,-,1,30,30,jlcpcb.com
+TOTAL,,,, ,,142,
