@@ -67,7 +67,7 @@ Home Assistant provides access to the sensor readings and allows supported senso
 | 16 | CN4 | LUX SENSOR | B5B-PH-K-S-_LF_SN | 1 | $2.10 | $2.10 | [AliExpress](https://www.aliexpress.com/item/1005007790877449.html) |
 | 17 | USB1 | TYPE-C_16P_QTWT | TYPE-C_16P_QTWT | 1 | $0.0713 | $0.0713 | [LCSC](https://www.lcsc.com/product-detail/C5187472.html) |
 | 18 | -	| PCB + Shipping | - | 1 | 30 | 30 | jlcpcb.com |
-| **TOTAL** | | | | **30** | | **$142** | |
+| **TOTAL** | | | | ** ** | | **$142** | |
 
 Changelog:
 - Reworking housing for an open design. Easier Assembly.
