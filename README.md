@@ -7,6 +7,9 @@ This is a compact, custom air quality monitor built around the ESP32-S3. I desig
 ![Alt text](https://github.com/CXD8/AIO-AIR-v2/blob/71408ca1630c75612f7a3e87ab16bef816e1d59f/pcb/images/AIO-AIR-v2-pcb-front.PNG)
 # Assembly
 ![Alt text](pcb/images/cad_new.png)
+![Alt text](pcb/images/assem2.png)
+![Alt text](pcb/images/assem1.png)
+
 # Schematic
 ![Alt text](https://github.com/CXD8/AIO-AIR-v2/blob/main/pcb/sch/sch.PNG)
 
